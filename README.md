@@ -34,15 +34,21 @@ python import_to_jianying_draft.py
 
 ### Eye-catching Shots
 
-![shot-1](assets/demo/shot_01.jpg)
-![shot-2](assets/demo/shot_02.jpg)
-![shot-3](assets/demo/shot_03.jpg)
-![shot-4](assets/demo/shot_04.jpg)
-![shot-5](assets/demo/shot_05.jpg)
-![shot-6](assets/demo/shot_06.jpg)
-![shot-7](assets/demo/shot_07.jpg)
-![shot-8](assets/demo/shot_08.jpg)
-![shot-9](assets/demo/shot_09.jpg)
+<p align="center">
+  <img src="assets/demo/shot_01.jpg" width="24%" />
+  <img src="assets/demo/shot_02.jpg" width="24%" />
+  <img src="assets/demo/shot_03.jpg" width="24%" />
+  <img src="assets/demo/shot_04.jpg" width="24%" />
+</p>
+<p align="center">
+  <img src="assets/demo/shot_05.jpg" width="24%" />
+  <img src="assets/demo/shot_06.jpg" width="24%" />
+  <img src="assets/demo/shot_07.jpg" width="24%" />
+  <img src="assets/demo/shot_08.jpg" width="24%" />
+</p>
+<p align="center">
+  <img src="assets/demo/shot_09.jpg" width="24%" />
+</p>
 
 ## Before vs After (Key Fixes)
 
@@ -51,14 +57,18 @@ python import_to_jianying_draft.py
 - **Before**: 固定浅色字幕在亮背景上容易“发白看不清”
 - **After**: 按字幕所在时刻底部背景亮度自动切换深/浅样式
 
-![subtitle-auto-contrast-after](assets/demo/compare/subtitle_after.jpg)
+<p align="center">
+  <img src="assets/demo/compare/subtitle_after.jpg" width="42%" />
+</p>
 
 ### 2) Scene Transition Gap Fix
 
 - **Before**: 慢速旁白导致时间轴拉长，scene 切换处可能出现黑场/停顿
 - **After**: 以视频时长推进时间轴，旁白按槽位裁切并淡出，切换更连贯
 
-![transition-gap-fix-after](assets/demo/compare/timing_after.jpg)
+<p align="center">
+  <img src="assets/demo/compare/timing_after.jpg" width="42%" />
+</p>
 
 ## Highlights
 
