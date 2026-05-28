@@ -1,28 +1,18 @@
-# v1.0.0 - Viral AI Shorts Studio
+# v1.0.0 - ai-shorts-automation
 
-## 中文版
-
-首个稳定版发布，提供一套可复现、低成本的竖屏 AI 短片生产流程：
-
-- 文生视频（MiniMax Hailuo）
-- 女声旁白合成（edge-tts）
-- 自动拼接与字幕烧录（ffmpeg）
-- 剪映草稿导入（VectCutAPI）
-
-### 这版解决了什么
-
-- **字幕可读性问题**：新增“按背景亮度自动切换明暗字幕”策略
-- **scene 切换黑场问题**：时间轴按视频长度推进，旁白按槽位裁切+淡出
+## 中文�?
+首个稳定版发布，提供一套可复现、低成本的竖�?AI 短片生产流程�?
+- 文生视频（MiniMax Hailuo�?- 女声旁白合成（edge-tts�?- 自动拼接与字幕烧录（ffmpeg�?- 剪映草稿导入（VectCutAPI�?
+### 这版解决了什�?
+- **字幕可读性问�?*：新增“按背景亮度自动切换明暗字幕”策�?- **scene 切换黑场问题**：时间轴按视频长度推进，旁白按槽位裁�?淡出
 - **竖屏适配问题**：横屏素材自动中心裁切为 `1080x1920`
 
 ### 交付内容
 
 - 核心脚本：`produce.py` / `media_vertical.py` / `assemble.py` / `import_to_jianying_draft.py`
-- 展示素材：`assets/demo/demo-preview.mp4` + 9 张截图
-- 文档模板：`README.md` / `WORKFLOW.md` / `CONTRIBUTING.md` / Issue & PR templates
+- 展示素材：`assets/demo/demo-preview.mp4` + 9 张截�?- 文档模板：`README.md` / `WORKFLOW.md` / `CONTRIBUTING.md` / Issue & PR templates
 
-### 快速体验
-
+### 快速体�?
 ```powershell
 python produce.py tts --force
 python assemble.py
