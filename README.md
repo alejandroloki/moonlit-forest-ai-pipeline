@@ -3,6 +3,10 @@
 > 从 0 到 1：文生视频 + 情绪旁白 + 自适应字幕 + 竖屏成片 + 剪映二创  
 > **目标：低成本、可复现、可展示、可开源冲 Star**
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#quick-start)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-required-007808?logo=ffmpeg&logoColor=white)](#quick-start)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![cover](assets/demo/shot_06.jpg)
 
 **你能一眼得到什么**
@@ -39,6 +43,22 @@ python import_to_jianying_draft.py
 ![shot-7](assets/demo/shot_07.jpg)
 ![shot-8](assets/demo/shot_08.jpg)
 ![shot-9](assets/demo/shot_09.jpg)
+
+## Before vs After (Key Fixes)
+
+### 1) Subtitle Auto-Contrast
+
+- **Before**: 固定浅色字幕在亮背景上容易“发白看不清”
+- **After**: 按字幕所在时刻底部背景亮度自动切换深/浅样式
+
+![subtitle-auto-contrast-after](assets/demo/compare/subtitle_after.jpg)
+
+### 2) Scene Transition Gap Fix
+
+- **Before**: 慢速旁白导致时间轴拉长，scene 切换处可能出现黑场/停顿
+- **After**: 以视频时长推进时间轴，旁白按槽位裁切并淡出，切换更连贯
+
+![transition-gap-fix-after](assets/demo/compare/timing_after.jpg)
 
 ## Highlights
 
