@@ -1,4 +1,4 @@
-# v1.0.0 - Moonlit Forest AI Pipeline
+# v1.0.0 - Viral AI Shorts Studio
 
 ## 中文版
 

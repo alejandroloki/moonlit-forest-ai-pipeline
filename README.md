@@ -1,6 +1,6 @@
-# Make Viral AI Shorts in One Pipeline
+# Viral AI Shorts Studio
 
-> 从 0 到 1：文生视频 + 情绪旁白 + 自适应字幕 + 竖屏成片 + 剪映二创  
+> 通用型工作流：文生视频 + 情绪旁白 + 自适应字幕 + 竖屏成片 + 剪映二创  
 > **目标：低成本、可复现、可展示、可开源冲 Star**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#quick-start)
