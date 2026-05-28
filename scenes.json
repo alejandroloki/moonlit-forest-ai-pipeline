@@ -1,0 +1,77 @@
+{
+  "title": "The Lost Messenger of the Moonlit Forest",
+  "model": "MiniMax-Hailuo-02",
+  "resolution": "768P",
+  "duration": 6,
+  "style_suffix": "dreamy fantasy, ethereal, cinematic, moonlit forest, glowing butterflies, magical particles, soft mist, silver-blue and violet palette, subtle golden glow, elegant poetic emotional mood, high detail, soft focus, vertical 9:16 portrait, slow cinematic movement, no oversaturated colors",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene01.mp4",
+      "vo": "在世界尽头，有一片只在月光下醒来的森林。",
+      "on_screen": "月光下醒来的森林",
+      "prompt": "[Push in] Enchanted forest at night, silver-blue moonlight on treetops, slow drifting mist, floating magical particles, tall ancient trees, cinematic fantasy, dreamy ethereal atmosphere"
+    },
+    {
+      "id": 2,
+      "file": "scene02.mp4",
+      "vo": "传说，迷路的人会在这里听见星辰的低语。",
+      "on_screen": "星辰的低语",
+      "prompt": "[Static shot] Macro close-up of glowing blue butterflies rising from magical grass, soft bokeh, sparkling particles, ethereal moonlit meadow, gentle slow motion"
+    },
+    {
+      "id": 3,
+      "file": "scene03.mp4",
+      "vo": "而今晚，一位失落的信使，带着最后一封信来到这里。",
+      "on_screen": "失落的信使",
+      "prompt": "[Tracking shot] Young mysterious messenger in pale cloak walking into moonlit forest, seen from behind medium shot, holding glowing crystal letter, slow motion cinematic"
+    },
+    {
+      "id": 4,
+      "file": "scene04.mp4",
+      "vo": "她不知道收信人是谁，只知道信会自己寻找归宿。",
+      "on_screen": "信会寻找归宿",
+      "prompt": "[Truck right] Messenger walks along magical path through giant glowing mushrooms, violet flower field, floating fireflies, soft blue purple light halo, side tracking shot"
+    },
+    {
+      "id": 5,
+      "file": "scene05.mp4",
+      "vo": "当月光触碰信封，沉睡的魔法被重新唤醒。",
+      "on_screen": "魔法被唤醒",
+      "prompt": "[Pan right] Crystal letter shines brightly, ancient runes appear floating in air, glowing butterflies circle the messenger, burst of magical particles, orbiting camera feel"
+    },
+    {
+      "id": 6,
+      "file": "scene06.mp4",
+      "vo": "森林的中心，站着一棵记得所有愿望的古树。",
+      "on_screen": "记得愿望的古树",
+      "prompt": "[Tilt up] Low angle epic shot of gigantic ancient tree in forest depths, golden glowing eye-like patterns on bark, sacred majestic atmosphere, silver mist"
+    },
+    {
+      "id": 7,
+      "file": "scene07.mp4",
+      "vo": "她终于明白，这封信不是写给别人，而是写给遗忘希望的人。",
+      "on_screen": "写给希望的信",
+      "prompt": "[Push in] Close-up slow motion: messenger places glowing crystal letter at tree roots, letter dissolves into silver light flowing into tree heart, tender magical light"
+    },
+    {
+      "id": 8,
+      "file": "scene08.mp4",
+      "vo": "那一刻，整片森林重新亮起，像夜空落在人间。",
+      "on_screen": "夜空落在人间",
+      "prompt": "[Pull out] Wide shot: ancient tree awakens, branches bloom with starlight flowers, gentle light spreads across entire forest, breathtaking beautiful fantasy panorama"
+    },
+    {
+      "id": 9,
+      "file": "scene09.mp4",
+      "vo": "有些旅程，不是为了抵达远方，而是为了找回心中的光。",
+      "on_screen": "找回心中的光",
+      "prompt": "[Pull out] Messenger turns and smiles, body slowly transforms into swarm of glowing butterflies flying toward the moon, emotional ethereal ending, moonlit forest wide view"
+    }
+  ],
+  "ending_title": {
+    "vo": "",
+    "on_screen": "The Lost Messenger of the Moonlit Forest",
+    "note": "Title card 65-70s via ffmpeg drawtext on final frame"
+  }
+}

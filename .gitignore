@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local env / secrets
+.env
+.env.*
+
+# Large generated media (keep lightweight demo assets only)
+audio/
+clips/
+clips_landscape/
+final/
+subs/
+tasks.json
+production_status.json
+jianying_draft.json
+
+# Third-party local dependency checkout
+VectCutAPI/
